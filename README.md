@@ -1,4 +1,4 @@
-# Pedro Henrique Valente 👋
+# Pedro Henrique Padilha Valente 👋
 
 ### Computer Science Student | Fiction Writer | Software Developer | Technology Enthusiast
 
