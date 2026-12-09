@@ -41,8 +41,15 @@ I believe that learning how to think is just as important as learning how to cod
 
 ### 📫 Let's Connect!
 
+
+### 📫 Let's Connect!
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/pedro-hp-valente/)
-[![Gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrohenriquepvalente@gmail.com)
+
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=pedrohenriquepvalente@gmail.com)
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/55021988772244)
+
 
 ---
 
